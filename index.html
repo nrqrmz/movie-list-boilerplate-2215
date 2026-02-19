@@ -26,6 +26,7 @@
       <!-- Your movie list goes here -->
 
       <template id="movieTemplate">
+        {{#movies}}
         <div class='col-3'>
           <div class="card">
             <img src="{{Poster}}" class="card-img-top" alt="Harry Potter and the Sorcerer's Stone poster">
@@ -36,6 +37,7 @@
             </div>
           </div>
         </div>
+        {{/movies}}
       </template>
 
 
