@@ -1,12 +1,9 @@
-import Mustache from "mustachejs";
+import { createApp, ref } from 'vue'
 
-const results = document.getElementById('results')
-const template = document.getElementById('movieTemplate').innerHTML // string
-
-fetch('https://www.omdbapi.com/?s=harry%20potter&apikey=adf1f2d7')
-  .then(response => response.json())
-  .then((data) => {
-    const movies = { movies: data.Search }
-    results.innerHTML = Mustache.render(template, movies)
-    // results.innerHTML = Mustache.render(template, { movies: data.Search })
-  })
+createApp({
+  setup() {
+    return {
+      count: ref(0)
+    }
+  }
+}).mount('#results')
